@@ -1,0 +1,12 @@
+import { Router } from "express"
+import controller from '../controllers/equipamentosController.js'
+
+const router = Router()
+
+router.get('/', controller.listar)
+router.get('/:codReg', controller.listarPorId)
+router.post('/', controller.cadastrar)
+router.put('/:codReg', controller.alterar)
+router.delete('/:codReg', controller.excluir)
+
+export default router
